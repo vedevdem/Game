@@ -1,0 +1,513 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"al",
+				"alien_number"
+			],
+			[
+				"Al",
+				"AlienInvasion"
+			],
+			[
+				"__",
+				"__init__"
+			],
+			[
+				"s",
+				"ship"
+			],
+			[
+				"mov",
+				"moving_right"
+			],
+			[
+				"_update_",
+				"_update_bullets"
+			],
+			[
+				"se",
+				"settings"
+			],
+			[
+				"K",
+				"KEYDOWN"
+			],
+			[
+				"e",
+				"event"
+			],
+			[
+				"S",
+				"Settings"
+			],
+			[
+				"re",
+				"responses"
+			],
+			[
+				"pi",
+				"pi_string"
+			],
+			[
+				"file",
+				"file_object"
+			],
+			[
+				"ba",
+				"battery_size"
+			],
+			[
+				"my",
+				"my_car2"
+			],
+			[
+				"my_",
+				"my_used_car"
+			],
+			[
+				"od",
+				"odometer_reading"
+			],
+			[
+				"ma",
+				"make_pizza"
+			],
+			[
+				"us",
+				"user_profile"
+			],
+			[
+				"pr",
+				"print_models"
+			],
+			[
+				"co",
+				"completed_models"
+			],
+			[
+				"c",
+				"current_design"
+			],
+			[
+				"f",
+				"full_name"
+			],
+			[
+				"res",
+				"response"
+			],
+			[
+				"p",
+				"points"
+			],
+			[
+				"d",
+				"dimension"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "/C/Users/kirill/ЯП_проекты/Python/python_work/matplot/die.py",
+			"settings":
+			{
+				"buffer_size": 158,
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "Packages/Python/Python.sublime-build",
+	"build_system_choices":
+	[
+		[
+			[
+				[
+					"Packages/Python/Python.sublime-build",
+					""
+				],
+				[
+					"Packages/Python/Python.sublime-build",
+					"Syntax Check"
+				]
+			],
+			[
+				"Packages/Python/Python.sublime-build",
+				""
+			]
+		],
+		[
+			[
+				[
+					"Packages/Python/Python.sublime-build",
+					""
+				],
+				[
+					"Packages/Python/Python.sublime-build",
+					"Syntax Check"
+				],
+				[
+					"Packages/User/untitled.sublime-build",
+					""
+				]
+			],
+			[
+				"Packages/Python/Python.sublime-build",
+				""
+			]
+		]
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"Package Control: In",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"package Control: Ins",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: Debu",
+				"Package Control: Enable Debug Mode"
+			],
+			[
+				"Package Control: Install Package",
+				"Package Control: Install Package"
+			],
+			[
+				"Debug ",
+				"Package Control: Enable Debug Mode"
+			],
+			[
+				"Pac",
+				"Package Control: Install Package"
+			],
+			[
+				"Inst",
+				"Package Control: Install Package"
+			],
+			[
+				"",
+				"Bookmarks: Select All"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/ship.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/alien_invasion.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/matplot/readable_eq_data.json",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/.sublime-debugger",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/debug.sublime-project",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/settings.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/alien.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/bullet.py",
+		"/C/Users/kirill/AppData/Roaming/Sublime Text/Packages/SublimeDebugger/Debugger.sublime-settings",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien_invasion/test.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/test_employee.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/Employee.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/test_survey.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/survey.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/names.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/test_name_function.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/name_function.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/language_survey.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/greet_user.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/remember_me.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/username.json",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/number_reader.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/nuber_writing.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alice.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/calc.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/write_message.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/birthday.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/file_math.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/file_reader.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/pi_digits.txt",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/my_electric_car.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/ElectricCar.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/car.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/Electric_car.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/my_car.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/dog.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/car_electro.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/import_pizza.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/pizza.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/user_profile.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/greet_users.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/person.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/formatted_name.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/greeter.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/mountain_poll.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/pets.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/unconffirmed_users.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/cities.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/counting.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/parrot.py",
+		"/C/Users/kirill/test.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/many.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/favorite_languages.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/user.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/alien.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/favourite_languages.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/magicians.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/cars.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/motorcycles.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/requested_toppings.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/bicycles.py",
+		"/C/Users/kirill/ЯП_проекты/Python/python_work/hello_world.py",
+		"/C/Users/kirill/AppData/Roaming/Sublime Text/Packages/User/untitled.sublime-build",
+		"/C/Users/kirill/AppData/Roaming/Sublime Text/Packages/User/a = 5",
+		"/C/Users/kirill/ЯП проекты/Python/python_work/hello_world.py"
+	],
+	"find":
+	{
+		"height": 48.8
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "/C/Users/kirill/ЯП_проекты/Python/python_work/matplot/die.py",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 158,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Python/Python.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 0.0
+	},
+	"input":
+	{
+		"height": 204.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.Debugger":
+	{
+		"height": 395.200012207,
+		"history":
+		[
+		]
+	},
+	"output.Debugger Console":
+	{
+		"height": 80.8,
+		"history":
+		[
+		]
+	},
+	"output.exec":
+	{
+		"height": 281.0,
+		"history":
+		[
+			"q",
+			"russian",
+			"q",
+			"russian",
+			"q",
+			"g",
+			"reg",
+			"mishin",
+			"skirill",
+			"krill",
+			"user",
+			"kirill",
+			"0",
+			"234",
+			"23",
+			"3242",
+			"123",
+			"12312",
+			"0",
+			"123",
+			"0",
+			"123",
+			"0",
+			"342",
+			"213212",
+			"290302",
+			"no",
+			"Everest",
+			"kirill",
+			"fs",
+			"quit",
+			"sdf",
+			"quit",
+			"kirill",
+			"34",
+			"324",
+			"ds",
+			"32r",
+			"23f",
+			"ads",
+			"asd",
+			"sdf"
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "Packages/Python/Python.sublime-build",
+	"project": "debug.sublime-project",
+	"replace":
+	{
+		"height": 0.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 150.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
